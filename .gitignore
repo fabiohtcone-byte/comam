@@ -1,0 +1,21 @@
+# Ambientes virtuais e runtime/cache local de modelos
+.venv/
+venv/
+env/
+.runtime/
+
+# Cache Python e testes
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+
+# Segredos e variáveis locais
+.env
+.streamlit/secrets.toml
+
+# Saídas temporárias e arquivos de sistema
+*.log
+Thumbs.db
+.DS_Store
